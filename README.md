@@ -10,11 +10,11 @@ Barra nova, Menu Iniciar próprio, 14 temas, player de música, mascote que dan�
 
 <a href="https://github.com/3FPSs/prisma-atualizacoes/releases/latest"><b>⬇️ Baixar o Prisma</b></a>
 &nbsp;·&nbsp;
-<a href="docs/prisma-apresentacao.mp4"><b>▶️ Ver o vídeo de apresentação</b></a>
+<a href="https://raw.githubusercontent.com/3FPSs/prisma-atualizacoes/main/docs/prisma-apresentacao.mp4"><b>▶️ Baixar o vídeo de apresentação (15 MB)</b></a>
 
 <br><br>
 
-<a href="docs/prisma-apresentacao.mp4"><img src="docs/preview.gif" width="300" alt="Prévia do vídeo de apresentação do Prisma"></a>
+<a href="https://raw.githubusercontent.com/3FPSs/prisma-atualizacoes/main/docs/prisma-apresentacao.mp4"><img src="docs/preview.gif" width="300" alt="Prévia do vídeo de apresentação do Prisma"></a>
 
 </div>
 
