@@ -6,9 +6,13 @@
 
 **O Windows inteiro com a sua cara.**
 
-Barra nova, Menu Iniciar próprio, 14 temas, player de música, mascote que dança no ritmo e luzes do PC sincronizadas. Tudo num app só, grátis.
+Barra nova, Menu Iniciar próprio, temas, player de música, mascote que dança no ritmo e luzes do PC sincronizadas. Tudo num app só, grátis.
 
-<a href="https://github.com/3FPSs/prisma-atualizacoes/releases/latest"><b>⬇️ Baixar o Prisma</b></a>
+<a href="https://apps.microsoft.com/detail/9NB8D1HFBCZG?hl=pt-BR&gl=BR"><b>Baixar na Microsoft Store</b></a>
+&nbsp;·&nbsp;
+<a href="https://github.com/3FPSs/prisma-atualizacoes/releases/latest"><b>Baixar pelo GitHub</b></a>
+&nbsp;·&nbsp;
+<a href="https://3fpss.github.io/prisma/"><b>Site do Prisma</b></a>
 &nbsp;·&nbsp;
 <a href="https://raw.githubusercontent.com/3FPSs/prisma-atualizacoes/main/docs/prisma-apresentacao.mp4"><b>▶️ Baixar o vídeo de apresentação (15 MB)</b></a>
 
@@ -22,13 +26,19 @@ Barra nova, Menu Iniciar próprio, 14 temas, player de música, mascote que dan�
 
 ## Como instalar
 
+**Pela Microsoft Store:** abra a [página do Prisma na loja](https://apps.microsoft.com/detail/9NB8D1HFBCZG?hl=pt-BR&gl=BR) e clique em instalar. A loja cuida das atualizações.
+
+**Pelo GitHub:**
+
 1. Abra a página da [versão mais nova](https://github.com/3FPSs/prisma-atualizacoes/releases/latest) e baixe o arquivo **Prisma-Setup-x.y.z.exe**.
 2. Abra o instalador. Se aparecer **"O Windows protegeu o computador"**, clique em **Mais informações → Executar assim mesmo**. O aviso aparece porque o instalador ainda não tem assinatura digital, que é um certificado pago.
 3. Pronto. O Prisma abre sozinho e mostra as boas-vindas.
 
 **Precisa de:** Windows 10 (versão 2004 ou mais nova) ou Windows 11, 64 bits.
 
-Depois de instalado, o Prisma **se atualiza sozinho**. Quando sai versão nova, ele avisa e atualiza com um clique. Cada versão traz a impressão digital **SHA-256** do instalador, e o Prisma confere antes de instalar.
+O programa é o mesmo nos dois. Instale só por um deles.
+
+Na versão do GitHub, quando sai versão nova, ele avisa e atualiza com um clique. Cada versão traz a impressão digital **SHA-256** do instalador, e o Prisma confere antes de instalar.
 
 ---
 
@@ -40,17 +50,18 @@ Depois de instalado, o Prisma **se atualiza sozinho**. Quando sai versão nova, 
 
 Uma barra de tarefas nova no lugar da do Windows.
 
-- **6 formatos:** Bolhas, Cápsula, Fita, Ilha, Doca e Inteira. Ela pode ficar embaixo, em cima ou em pé nas laterais.
+- **7 formatos:** Bolhas, Cápsula, Fita, Ilha, Três ilhas, Doca e Inteira. Ela pode ficar embaixo, em cima ou em pé nas laterais.
 - **Fundos de vidro, neon, terminal, claro, invisível** ou com o degradê do tema.
 - **Música na barra:** capa, faixa e controles, sem abrir nada.
 - **Medidores em anel** de CPU, GPU, RAM e ping, ao vivo. Ficam âmbar quando o PC aperta.
 - **Estilos prontos** que trocam o visual inteiro com um clique.
+- **Painel rápido** com Wi-Fi, Bluetooth, volume, saída de som e Modo Jogo, no seu tema.
 
 <img src="docs/barras.jpg" alt="Seis estilos da Barra Prisma">
 
 ### Iniciar do Prisma
 
-Um Menu Iniciar próprio, no mesmo visual da barra. Abre pelo logo do Prisma ou pela tecla Windows.
+Um Menu Iniciar próprio, no mesmo visual da barra. Abre pelo logo do Prisma ou pela tecla Windows, em **5 estilos**: Clássico, Lista, Painel, Lançador e Tela cheia.
 
 - **Pesquisa tudo:** apps, arquivos, pastas e configurações do Windows. Também faz contas (digite `12x7`) e conversões (`5 km em mi`). A busca de arquivos é só pelo nome e nada sai do PC.
 - **Fixados com pastas:** arraste um app sobre outro para criar uma pasta.
@@ -60,7 +71,7 @@ Um Menu Iniciar próprio, no mesmo visual da barra. Abre pelo logo do Prisma ou 
 
 ### Temas
 
-14 temas prontos, que mudam o app, a barra e o Iniciar juntos. Você também pode criar o seu no editor de temas.
+8 temas grátis, que mudam o app, a barra e o Iniciar juntos. Você também pode criar o seu no editor de temas ou aplicar um visual completo da **Galeria**, publicado por outras pessoas.
 
 - **Grafite:** preto de verdade, zero distração.
 - **Aurora:** pinta tudo com as cores da capa que está tocando.
@@ -72,7 +83,7 @@ Um Menu Iniciar próprio, no mesmo visual da barra. Abre pelo logo do Prisma ou 
 
 ### E mais
 
-- **Player de música** com rádios, playlists inteligentes e estatísticas do que você ouve.
+- **Player de música** com a tela Tocando agora, letra sincronizada, karaokê, equalizador, rádios, playlists inteligentes e estatísticas do que você ouve.
 - **Mascote dançarino:** um bichinho na barra que dança no ritmo da música.
 - **Luzes do PC no ritmo:** placa-mãe, memória, fitas de LED e cooler piscando com a música (usa o OpenRGB, baixado num clique).
 - **Fundo vivo:** papel de parede animado que reage à música.
@@ -87,7 +98,7 @@ Um Menu Iniciar próprio, no mesmo visual da barra. Abre pelo logo do Prisma ou 
 O Prisma é **grátis**: tudo o que aparece acima vem sem pagar nada.
 
 Quem quiser ajudar o projeto pode comprar o **Pacote Apoiador**, dentro do app em **Temas → Apoio**. É um pagamento único, a licença vale para sempre e não fica presa a um PC. O pacote traz:
-- temas exclusivos;
+- 5 temas exclusivos;
 - barra animada;
 - espectros especiais;
 - pacotes de época, como Natal e Carnaval.
@@ -111,7 +122,7 @@ Sim. Desligue a Barra Prisma em **Personalizar → Barra Prisma**, ou feche o Pr
 Não. A barra sai da frente em jogos e vídeos em tela cheia, e o Modo Jogo liga sozinho.
 
 **Onde fica o código?**
-Este repositório guarda só os **instaladores** de cada versão, em **Releases**. O código do Prisma não fica aqui.
+Este repositório guarda só os **instaladores** de cada versão, em **Releases**, e a [política de privacidade](PRIVACIDADE.md). O código do Prisma não fica aqui.
 
 ---
 
